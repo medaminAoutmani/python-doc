@@ -1,0 +1,12 @@
+include README.md
+include TEST_REPORT.md
+include LICENSE
+include PHASE1_SOURCE_INVENTORY.md
+include TRACEABILITY_MATRIX.md
+include CODE_EXAMPLE_COVERAGE.md
+include README_FIRST.txt
+include SOURCES_AND_ATTRIBUTION.txt
+recursive-include docs_src *
+recursive-include src/data_science_exam_guide/site *
+recursive-include tests *.py
+recursive-include tools *.mjs *.py

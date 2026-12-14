@@ -1,0 +1,20 @@
+DATA SCIENCE EXAM GUIDE — SOURCES AND ATTRIBUTION
+
+The guide was prepared from the eight PDF references supplied in the project folder. Seven workshop PDFs are the academic sources; the roadmap is used to organize the study path and is not treated as evidence for claims attributed to a workshop. The interactive guide includes topic level citations and a searchable traceability matrix.
+
+WORKSHOP SOURCES
+- atelier-stats-python-r.pdf — Atelier 1, statistics and sampling.
+- atelier-encodage-python-r.pdf — Atelier 2, transformations, encoding, and feature engineering.
+- atelier-manquantes-python-r.pdf — Atelier 3, missing data.
+- atelier-imputation-python-r.pdf — Atelier 4, advanced imputation.
+- atelier-regression-python-r.pdf — Atelier 5, regression.
+- atelier-classification.pdf — Atelier 6, classification.
+- atelier-clustering.pdf — Atelier 7, clustering.
+
+ORGANIZATIONAL REFERENCE
+- Roadmap_Complete_KDD_Python_7_Ateliers_ENSAM_FINAL.pdf — used to organize the seven topics into a KDD sequence; it does not replace workshop page evidence.
+
+SOURCE LIMITS
+The workshop PDFs refer to companion CSV files that were not present in the project folder. The guide does not claim to reproduce the workshops' dataset specific numerical results. Synthetic examples are supplementary, reproducible teaching data and are labeled as Python complements or good practices. Methods added beyond the source evidence are marked in the guide. Read the built in Traceability and Source inventory chapters for page level mapping and companion data details.
+
+The package is provided for offline educational study. Course derived prose and figures retain their respective source attribution; public redistribution permission should be confirmed with the rights holder before republication.

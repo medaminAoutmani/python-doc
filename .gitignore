@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+
+# Garder l'édition hors ligne dans le dépôt, sans les artefacts de paquetage.
+dist/*
+!dist/offline/
+!dist/offline/**
+!dist/data-science-exam-guide-offline.zip

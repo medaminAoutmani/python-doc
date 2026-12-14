@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Guide hors ligne de science des données en Python et de révision KDD">
+  <title>GUIDE D’EXAMEN EN SCIENCE DES DONNÉES</title>
+  <style>__GUIDE_CSS__</style>
+</head>
+<body>
+  <header class="topbar">
+    <button class="icon-button menu-toggle" id="menu-toggle" aria-label="Afficher ou masquer la navigation" aria-expanded="false">☰</button>
+    <a class="brand" href="#/home" aria-label="Accueil du guide d’examen en science des données">
+      <span class="brand-mark">DS</span>
+      <span class="brand-name">SCIENCE DES DONNÉES <b>GUIDE D’EXAMEN</b></span>
+    </a>
+    <div class="search-wrap">
+      <label class="visually-hidden" for="search-input">Rechercher dans le guide</label>
+      <input id="search-input" type="search" placeholder="Rechercher un sujet…" autocomplete="off">
+      <kbd>/</kbd>
+      <div id="search-results" class="search-results" role="listbox" aria-label="Résultats de recherche" hidden></div>
+    </div>
+    <button class="icon-button theme-toggle" id="theme-toggle" aria-label="Changer de thème" title="Passer du thème clair au thème sombre">◐</button>
+  </header>
+  <div class="layout">
+    <nav class="sidebar" id="sidebar" aria-label="Documentation navigation">
+      <div class="sidebar-overline">GUIDE DE RÉVISION</div>
+      <div id="nav-tree"></div>
+      <div class="sidebar-footnote">Fonctionne hors ligne · Python 3.10+</div>
+    </nav>
+    <main id="main-content" tabindex="-1">
+      <div class="breadcrumbs" id="breadcrumbs"></div>
+      <div class="page-kicker" id="page-kicker"></div>
+      <h1 id="page-title">Chargement du guide…</h1>
+      <p class="page-summary" id="page-summary"></p>
+      <div class="draft-banner" id="draft-banner" hidden></div>
+      <article id="page-content" class="prose"></article>
+      <nav class="page-nav" id="page-nav" aria-label="Pages précédente et suivante"></nav>
+      <footer class="page-footer">GUIDE D’EXAMEN EN SCIENCE DES DONNÉES · Édition hors ligne</footer>
+    </main>
+    <aside class="toc-panel" id="toc-panel" aria-label="Dans cette page">
+      <div class="toc-title">DANS CETTE PAGE</div>
+      <nav id="toc"></nav>
+    </aside>
+  </div>
+  <noscript>Ce guide hors ligne nécessite JavaScript pour charger son index local de chapitres. Aucune connexion Internet n’est utilisée.</noscript>
+  <script id="guide-pages-data" type="application/json">__GUIDE_PAGES_JSON__</script>
+  <script id="guide-search-data" type="application/json">__GUIDE_SEARCH_JSON__</script>
+  <script>__GUIDE_JS__</script>
+</body>
+</html>

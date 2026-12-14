@@ -1,0 +1,37 @@
+[build-system]
+requires = []
+build-backend = "build_backend"
+backend-path = ["tools"]
+
+[project]
+name = "data-science-exam-guide"
+version = "0.1.0"
+description = "Offline Python data science and KDD exam documentation for ENSAM students"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "DATA SCIENCE EXAM GUIDE contributors" }]
+keywords = ["data science", "KDD", "statistics", "machine learning", "ENSAM", "offline documentation"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Education",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
+  "Topic :: Education",
+  "Topic :: Documentation",
+]
+dependencies = []
+
+[project.scripts]
+data-science-guide = "data_science_exam_guide.cli:main"
+data-science-guide-path = "data_science_exam_guide.cli:print_docs_path"
+data-science-guide-examples = "data_science_exam_guide.examples:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
