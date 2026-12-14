@@ -1,13 +1,13 @@
-DATA SCIENCE EXAM GUIDE — OFFLINE EDITION
+GUIDE DE DATA SCIENCE — ÉDITION HORS LIGNE
 
-Extract the ZIP and double-click index.html. No Python, pip, terminal, installation or internet connection is required.
+Extrayez le fichier ZIP, puis double-cliquez sur index.html. Python, pip, un terminal, une installation et une connexion Internet ne sont pas nécessaires.
 
-START HERE
-1. Extract this ZIP to a folder.
-2. Double-click index.html.
+POUR COMMENCER
+1. Extrayez le ZIP dans un dossier.
+2. Double-cliquez sur index.html.
 
-The guide opens directly in your browser. It needs no local server or Node.js. Search, navigation, themes, equations, examples, and quizzes are included in the single HTML file.
+Le guide s’ouvre directement dans votre navigateur. Il ne nécessite ni serveur local ni Node.js. La recherche, la navigation, les thèmes, les équations, les exemples et les quiz sont réunis dans ce fichier HTML unique.
 
-For code examples, use the Copy button. If the browser blocks clipboard access for a local file, the code is selected so you can press Ctrl+C. Python packages mentioned in examples (such as pandas or scikit-learn) are needed only if you choose to run those examples in your own Python environment.
+Pour copier un exemple, utilisez le bouton Copier. Si le navigateur bloque l’accès au presse-papiers pour un fichier local, le code est sélectionné : appuyez sur Ctrl+C. Les bibliothèques Python mentionnées dans les exemples (comme pandas ou scikit-learn) ne sont nécessaires que si vous décidez d’exécuter ces exemples dans votre environnement Python.
 
-This package is an offline study reference. See SOURCES_AND_ATTRIBUTION.txt for source details and limitations.
+Ce paquet est un support d’étude hors ligne. Consultez SOURCES_AND_ATTRIBUTION.txt pour connaître les sources et les limites du contenu.

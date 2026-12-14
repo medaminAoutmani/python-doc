@@ -106,7 +106,7 @@ function renderPage(id, { scroll = true } = {}) {
   activePageId = page.id;
   titleEl.textContent = page.title;
   summaryEl.textContent = page.summary || "";
-  kickerEl.textContent = page.kicker || page.group || "DATA SCIENCE EXAM GUIDE";
+  kickerEl.textContent = page.kicker || page.group || "GUIDE DE DATA SCIENCE";
   document.title = `${page.title} · GUIDE D’EXAMEN EN SCIENCE DES DONNÉES`;
   contentEl.innerHTML = page.html;
   breadcrumbsEl.innerHTML = `<a href="#/home">Accueil</a><span class="sep">/</span><span>${escapeHtml(page.group || "Guide")}</span><span class="sep">/</span><strong>${escapeHtml(page.title)}</strong>`;

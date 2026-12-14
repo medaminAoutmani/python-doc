@@ -144,19 +144,19 @@ function makeZip(entries) {
 const references = new Set(["TRACEABILITY_MATRIX.md", "PHASE1_SOURCE_INVENTORY.md"]);
 const sourceDocs = [
   {
-    id: "traceability", group: "Sources", title: "Topic-to-source traceability", shortTitle: "Traceability",
-    summary: "Maps each guide topic to the workshop PDF and page evidence used to support it.",
-    kicker: "SOURCE DOCUMENT", status: "draft", html: markdownToHtml(await readFile(path.join(projectRoot, "TRACEABILITY_MATRIX.md"), "utf8")),
+    id: "traceability", group: "Sources", title: "Traçabilité des thèmes aux sources", shortTitle: "Traçabilité",
+    summary: "Associe chaque thème du guide au PDF d’atelier et aux pages qui l’étayent.",
+    kicker: "DOCUMENT SOURCE", status: "draft", html: markdownToHtml(await readFile(path.join(projectRoot, "TRACEABILITY_MATRIX.md"), "utf8")),
   },
   {
-    id: "source-inventory", group: "Sources", title: "Source PDF inventory", shortTitle: "Source inventory",
-    summary: "Lists the supplied PDFs, their scope, and companion materials that were not present.",
-    kicker: "SOURCE DOCUMENT", status: "draft", html: markdownToHtml(await readFile(path.join(projectRoot, "PHASE1_SOURCE_INVENTORY.md"), "utf8")),
+    id: "source-inventory", group: "Sources", title: "Inventaire des PDF sources", shortTitle: "Inventaire des sources",
+    summary: "Répertorie les PDF fournis, leur contenu et les documents complémentaires absents.",
+    kicker: "DOCUMENT SOURCE", status: "draft", html: markdownToHtml(await readFile(path.join(projectRoot, "PHASE1_SOURCE_INVENTORY.md"), "utf8")),
   },
   {
-    id: "code-coverage", group: "Sources", title: "Python example coverage audit", shortTitle: "Code coverage",
-    summary: "A conservative method-by-method audit of runnable Python examples, outputs, testing, and source evidence.",
-    kicker: "SOURCE DOCUMENT", status: "draft", html: markdownToHtml(await readFile(path.join(projectRoot, "CODE_EXAMPLE_COVERAGE.md"), "utf8")),
+    id: "code-coverage", group: "Sources", title: "Audit de couverture des exemples Python", shortTitle: "Couverture du code",
+    summary: "Vérifie chaque méthode : exemples Python exécutables, sorties, contrôles et références aux sources.",
+    kicker: "DOCUMENT SOURCE", status: "draft", html: markdownToHtml(await readFile(path.join(projectRoot, "CODE_EXAMPLE_COVERAGE.md"), "utf8")),
   },
 ];
 const allPages = [...pages, ...deepDivePages, ...sourceDocs];
@@ -252,8 +252,8 @@ await writeFile(path.join(outputRoot, "search-index.json"), JSON.stringify(searc
 
 await mkdir(offlineRoot, { recursive: true });
 await writeFile(path.join(offlineRoot, "index.html"), standaloneHtml, "utf8");
-const firstReadme = `DATA SCIENCE EXAM GUIDE — OFFLINE EDITION\n\nExtract the ZIP and double-click index.html. No Python, pip, terminal, installation or internet connection is required.\n\nSTART HERE\n1. Extract this ZIP to a folder.\n2. Double-click index.html.\n\nThe guide opens directly in your browser. It needs no local server or Node.js. Search, navigation, themes, equations, examples, and quizzes are included in the single HTML file.\n\nFor code examples, use the Copy button. If the browser blocks clipboard access for a local file, the code is selected so you can press Ctrl+C. Python packages mentioned in examples (such as pandas or scikit-learn) are needed only if you choose to run those examples in your own Python environment.\n\nThis package is an offline study reference. See SOURCES_AND_ATTRIBUTION.txt for source details and limitations.\n`;
-const attribution = `DATA SCIENCE EXAM GUIDE — SOURCES AND ATTRIBUTION\n\nThe guide was prepared from the eight PDF references supplied in the project folder. Seven workshop PDFs are the academic sources; the roadmap is used to organize the study path and is not treated as evidence for claims attributed to a workshop. The interactive guide includes topic level citations and a searchable traceability matrix.\n\nWORKSHOP SOURCES\n- atelier-stats-python-r.pdf — Atelier 1, statistics and sampling.\n- atelier-encodage-python-r.pdf — Atelier 2, transformations, encoding, and feature engineering.\n- atelier-manquantes-python-r.pdf — Atelier 3, missing data.\n- atelier-imputation-python-r.pdf — Atelier 4, advanced imputation.\n- atelier-regression-python-r.pdf — Atelier 5, regression.\n- atelier-classification.pdf — Atelier 6, classification.\n- atelier-clustering.pdf — Atelier 7, clustering.\n\nORGANIZATIONAL REFERENCE\n- Roadmap_Complete_KDD_Python_7_Ateliers_ENSAM_FINAL.pdf — used to organize the seven topics into a KDD sequence; it does not replace workshop page evidence.\n\nSOURCE LIMITS\nThe workshop PDFs refer to companion CSV files that were not present in the project folder. The guide does not claim to reproduce the workshops' dataset specific numerical results. Synthetic examples are supplementary, reproducible teaching data and are labeled as Python complements or good practices. Methods added beyond the source evidence are marked in the guide. Read the built in Traceability and Source inventory chapters for page level mapping and companion data details.\n\nThe package is provided for offline educational study. Course derived prose and figures retain their respective source attribution; public redistribution permission should be confirmed with the rights holder before republication.\n`;
+const firstReadme = await readFile(path.join(projectRoot, "README_FIRST.txt"), "utf8");
+const attribution = await readFile(path.join(projectRoot, "SOURCES_AND_ATTRIBUTION.txt"), "utf8");
 await writeFile(path.join(offlineRoot, "README_FIRST.txt"), firstReadme, "utf8");
 await writeFile(path.join(offlineRoot, "SOURCES_AND_ATTRIBUTION.txt"), attribution, "utf8");
 await writeFile(path.join(projectRoot, "README_FIRST.txt"), firstReadme, "utf8");

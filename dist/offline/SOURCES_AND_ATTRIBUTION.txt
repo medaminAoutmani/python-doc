@@ -1,20 +1,20 @@
-DATA SCIENCE EXAM GUIDE — SOURCES AND ATTRIBUTION
+GUIDE DE DATA SCIENCE — SOURCES ET ATTRIBUTION
 
-The guide was prepared from the eight PDF references supplied in the project folder. Seven workshop PDFs are the academic sources; the roadmap is used to organize the study path and is not treated as evidence for claims attributed to a workshop. The interactive guide includes topic level citations and a searchable traceability matrix.
+Le guide a été préparé à partir des huit PDF de référence fournis dans le dossier du projet. Les sept PDF d’atelier constituent les sources pédagogiques ; la feuille de route organise le parcours d’étude, mais ne sert pas de preuve pour les affirmations attribuées à un atelier. Le guide interactif contient des références par thème et une matrice de traçabilité consultable.
 
-WORKSHOP SOURCES
-- atelier-stats-python-r.pdf — Atelier 1, statistics and sampling.
-- atelier-encodage-python-r.pdf — Atelier 2, transformations, encoding, and feature engineering.
-- atelier-manquantes-python-r.pdf — Atelier 3, missing data.
-- atelier-imputation-python-r.pdf — Atelier 4, advanced imputation.
-- atelier-regression-python-r.pdf — Atelier 5, regression.
+SOURCES DES ATELIERS
+- atelier-stats-python-r.pdf — Atelier 1, statistiques et échantillonnage.
+- atelier-encodage-python-r.pdf — Atelier 2, transformations, encodage et création de variables.
+- atelier-manquantes-python-r.pdf — Atelier 3, données manquantes.
+- atelier-imputation-python-r.pdf — Atelier 4, imputation avancée.
+- atelier-regression-python-r.pdf — Atelier 5, régression.
 - atelier-classification.pdf — Atelier 6, classification.
-- atelier-clustering.pdf — Atelier 7, clustering.
+- atelier-clustering.pdf — Atelier 7, segmentation.
 
-ORGANIZATIONAL REFERENCE
-- Roadmap_Complete_KDD_Python_7_Ateliers_ENSAM_FINAL.pdf — used to organize the seven topics into a KDD sequence; it does not replace workshop page evidence.
+DOCUMENT D’ORGANISATION
+- Roadmap_Complete_KDD_Python_7_Ateliers_ENSAM_FINAL.pdf — sert à organiser les sept thèmes selon le processus KDD ; il ne remplace pas les références aux pages des ateliers.
 
-SOURCE LIMITS
-The workshop PDFs refer to companion CSV files that were not present in the project folder. The guide does not claim to reproduce the workshops' dataset specific numerical results. Synthetic examples are supplementary, reproducible teaching data and are labeled as Python complements or good practices. Methods added beyond the source evidence are marked in the guide. Read the built in Traceability and Source inventory chapters for page level mapping and companion data details.
+LIMITES DES SOURCES
+Les PDF des ateliers font référence à des fichiers CSV complémentaires qui n’étaient pas présents dans le dossier du projet. Le guide ne prétend pas reproduire les résultats numériques propres aux jeux de données des ateliers. Les exemples synthétiques sont des compléments pédagogiques reproductibles et sont signalés comme compléments Python ou bonnes pratiques. Les méthodes ajoutées au-delà des sources sont indiquées dans le guide. Consultez les chapitres Traçabilité et Inventaire des sources pour les liens vers les pages et les détails sur les données complémentaires.
 
-The package is provided for offline educational study. Course derived prose and figures retain their respective source attribution; public redistribution permission should be confirmed with the rights holder before republication.
+Ce paquet est fourni pour l’étude hors ligne. Les textes et figures tirés des cours conservent l’attribution de leurs sources respectives ; l’autorisation de redistribution publique doit être confirmée auprès des ayants droit avant toute republication.
